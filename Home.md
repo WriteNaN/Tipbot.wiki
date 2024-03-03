@@ -1,4 +1,6 @@
-# Discord Tipbot Docs 🤖 
+<h1>Discord Tipbot Docs 🤖</h1>
+
+⚠️ WARNING: THIS IS WIP.
 
 ### Table of Contents 📜 
 1. [Self Hosting](https://github.com/WriteNaN/Tipbot/wiki/Hosting)
