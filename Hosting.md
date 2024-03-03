@@ -1,6 +1,5 @@
 # Prerequisites
 - [git](https://git-scm.com/)
-- [bun](https://bun.sh/)
 - [docker](https://docker.io)
 
 
